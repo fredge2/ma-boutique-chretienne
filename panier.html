@@ -56,7 +56,9 @@
           <a href="cadres.html">Cadres</a>
           <a href="divers.html">Divers</a>
           <a href="blog.html">Blog</a>
+          <a href="histoire-prieres.html">Histoire & Prières</a>
           <a href="contact.html">Contact</a>
+          
         </nav>
 
         <div class="actions-entete">
@@ -117,7 +119,7 @@
             <form
               name="commande-boutique"
               method="POST"
-              action="panier.html?commande=ok"
+              action="/panier.html?commande=ok"
               data-netlify="true"
               class="formulaire-site"
             >
@@ -201,6 +203,32 @@
                 montant exact avec les frais de port et le lien de règlement.
               </p>
 
+              <div
+                class="champ-groupe"
+                style="display: flex; align-items: flex-start; gap: 0.6rem;"
+              >
+                <input
+                  type="checkbox"
+                  id="cmd-cgv"
+                  name="acceptation-cgv"
+                  required
+                  style="width: auto; margin-top: 0.25rem; cursor: pointer;"
+                />
+                <label
+                  for="cmd-cgv"
+                  style="margin: 0; font-weight: 400; font-size: 0.95rem; cursor: pointer;"
+                >
+                  J'ai lu et j'accepte les
+                  <a
+                     href="mentions-legales-cgv.html#cgv"
+                     target="_blank"
+                    rel="noopener noreferrer"
+                     style="color: inherit; text-decoration: underline; text-underline-offset: 2px;"
+                     >Conditions Générales de Vente</a>
+                  *
+                </label>
+              </div>
+
               <button type="submit" class="btn-principal btn-plein">
                 Envoyer ma commande
               </button>
@@ -227,12 +255,14 @@
             <a href="cadres.html">Cadres</a>
             <a href="divers.html">Divers</a>
             <a href="blog.html">Blog</a>
+            <a href="histoire-prieres.html">Histoire & Prières</a>
             <a href="panier.html">Panier</a>
             <a href="contact.html">Contact</a>
+            <a href="mentions-legales-cgv.html">Mentions légales & CGV</a>
           </nav>
 
           <a
-            href="mailto:contact@maboutiquechretienne.fr"
+            href="mailto:patrimoine.chretien.vivant@gmail.com"
             class="lien-email-footer"
           >
             <svg

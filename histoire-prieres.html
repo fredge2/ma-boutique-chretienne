@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Histoire des dévotions & Prières chrétiennes — Ma Boutique Chrétienne
+    </title>
+    <meta
+      name="description"
+      content="Découvrez l'histoire et le sens spirituel des grandes traditions chrétiennes : la prière du cœur, l'Angélus, la dévotion au Sacré-Cœur de Jésus et Saint Michel Archange."
+    />
+    <link
+      rel="canonical"
+      href="https://ma-boutique-chretienne.eu/histoire-prieres.html"
+    />
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+
+    <!-- Partage réseaux sociaux (Open Graph) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:site_name" content="Ma Boutique Chrétienne" />
+    <meta
+      property="og:url"
+      content="https://ma-boutique-chretienne.eu/histoire-prieres.html"
+    />
+    <meta
+      property="og:title"
+      content="Histoire des dévotions & Prières chrétiennes — Ma Boutique Chrétienne"
+    />
+    <meta
+      property="og:description"
+      content="Origines historiques, symbolique des images pieuses et guide de méditation pour la prière quotidienne."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Données structurées SEO (Fil d'Ariane + Page éditoriale) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Accueil",
+                "item": "https://ma-boutique-chretienne.eu/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Histoire & Prières",
+                "item": "https://ma-boutique-chretienne.eu/histoire-prieres.html"
+              }
+            ]
+          },
+          {
+            "@type": "CollectionPage",
+            "name": "Histoire des dévotions & Prières chrétiennes",
+            "description": "Repères historiques et spirituels sur la prière du cœur, l'Angélus, le Sacré-Cœur de Jésus et Saint Michel Archange.",
+            "inLanguage": "fr-FR"
+          }
+        ]
+      }
+    </script>
+
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+
+      /* Bloc Accès rapide avec cartes individuelles */
+      .sommaire-prieres {
+        background-color: #faf7f2;
+        border: 1px solid #e6dcc8;
+        border-radius: 12px;
+        padding: 1.5rem 1.6rem;
+        margin-bottom: 2.5rem;
+      }
+
+      .sommaire-prieres h2 {
+        font-size: 1.35rem;
+        margin-bottom: 1rem;
+        color: #4a3b28;
+      }
+
+      .sommaire-liste {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 0.9rem;
+      }
+
+      .sommaire-carte {
+        display: flex;
+        flex-direction: column;
+        gap: 0.25rem;
+        background-color: #ffffff;
+        border: 1px solid #e4d7be;
+        border-left: 4px solid #b68938;
+        border-radius: 8px;
+        padding: 0.9rem 1.1rem;
+        text-decoration: none;
+        box-shadow: 0 2px 8px rgba(74, 59, 40, 0.04);
+        transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+      }
+
+      .sommaire-carte:hover {
+        background-color: #fdfaf4;
+        transform: translateY(-2px);
+        box-shadow: 0 6px 16px rgba(182, 137, 56, 0.14);
+      }
+
+      .sommaire-etiquette {
+        font-size: 0.78rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        color: #9e742b;
+      }
+
+      .sommaire-titre {
+        font-size: 1.02rem;
+        font-weight: 600;
+        color: #3f3222;
+      }
+
+      /* Articles détaillés */
+      .liste-articles-longs {
+        display: flex;
+        flex-direction: column;
+        gap: 2.2rem;
+      }
+
+      .article-long {
+        scroll-margin-top: 2rem;
+      }
+
+      .article-long h2 {
+        margin-bottom: 0.9rem;
+      }
+
+      .article-long h3 {
+        font-size: 1.15rem;
+        margin-top: 1.3rem;
+        margin-bottom: 0.5rem;
+        color: #4a3b28;
+      }
+
+      .encadre-meditation {
+        background-color: #faf7f2;
+        border: 1px solid #e6dcc8;
+        border-radius: 8px;
+        padding: 1.2rem 1.4rem;
+        margin: 1.2rem 0;
+      }
+
+      .encadre-meditation-titre {
+        font-weight: 600;
+        color: #7c581c;
+        margin-bottom: 0.5rem;
+      }
+
+      .encadre-meditation ul {
+        margin: 0.4rem 0 0 1.2rem;
+        padding: 0;
+      }
+
+      .encadre-meditation li {
+        margin-bottom: 0.35rem;
+      }
+
+      /* Nouveaux boutons-liens sous chaque prière */
+      .article-long .lien-categorie {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        margin-top: 0.4rem;
+        padding: 0.55rem 1.2rem;
+        background-color: #f4ecdc;
+        color: #6b4c18;
+        border: 1px solid #dec79b;
+        border-radius: 999px;
+        font-size: 0.94rem;
+        font-weight: 600;
+        text-decoration: none;
+        transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+      }
+
+      .article-long .lien-categorie:hover {
+        background-color: #eadbc0;
+        color: #4f370f;
+        transform: translateY(-1px);
+        box-shadow: 0 3px 10px rgba(182, 137, 56, 0.14);
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <a href="#contenu-principal" class="lien-evitement">
+      Aller au contenu principal
+    </a>
+
+    <div class="barre-info">
+      Impression d'art sur papier épais • Emballage renforcé • Expédition
+      soignée
+    </div>
+
+    <header class="entete">
+      <div class="conteneur entete-contenu">
+        <a href="index.html" class="logo">
+          <span class="logo-symbole" aria-hidden="true">✝</span>
+          <span>Ma Boutique Chrétienne</span>
+        </a>
+
+        <nav
+          class="nav-principale"
+          id="nav-principale"
+          aria-label="Navigation principale"
+        >
+          <a href="index.html">Accueil</a>
+          <a href="affiches.html">Affiches</a>
+          <a href="cadres.html">Cadres</a>
+          <a href="divers.html">Divers</a>
+          <a href="blog.html">Blog</a>
+          <a href="histoire-prieres.html" aria-current="page"
+            >Histoire & Prières</a
+          >
+          <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="actions-entete">
+          <button
+            type="button"
+            class="btn-panier"
+            id="ouvrir-panier"
+            aria-controls="tiroir-panier"
+            aria-expanded="false"
+            aria-label="Ouvrir votre sélection"
+          >
+            Panier (<span id="compteur-panier">0</span>)
+          </button>
+          <button
+            type="button"
+            class="btn-menu-mobile"
+            id="btn-menu-mobile"
+            aria-controls="nav-principale"
+            aria-expanded="false"
+          >
+            Menu
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="contenu-principal">
+      <section class="entete-page">
+        <div class="conteneur">
+          <nav class="fil-ariane" aria-label="Fil d'Ariane">
+            <a href="index.html">Accueil</a> /
+            <span>Histoire & Prières</span>
+          </nav>
+          <h1>Histoire des dévotions & Prières</h1>
+          <p>
+            Comprendre les origines historiques, le symbolisme artistique et
+            l'esprit des grandes prières de la tradition chrétienne.
+          </p>
+        </div>
+      </section>
+
+      <section
+        class="conteneur section-espace"
+        aria-label="Sommaire et fiches de dévotion"
+      >
+        <!-- Sommaire cliquable -->
+        <!-- Sommaire cliquable en cartes -->
+        <nav class="sommaire-prieres" aria-label="Accès rapide aux thèmes">
+          <h2>Accès rapide aux prières et traditions</h2>
+          <ul class="sommaire-liste">
+            <li>
+              <a href="#priere-du-coeur" class="sommaire-carte">
+                <span class="sommaire-etiquette">Tradition orientale</span>
+                <span class="sommaire-titre">1. La prière du cœur</span>
+              </a>
+            </li>
+            <li>
+              <a href="#angelus" class="sommaire-carte">
+                <span class="sommaire-etiquette">Matin, midi et soir</span>
+                <span class="sommaire-titre">2. L'Angélus</span>
+              </a>
+            </li>
+            <li>
+              <a href="#sacre-coeur" class="sommaire-carte">
+                <span class="sommaire-etiquette">Paray-le-Monial</span>
+                <span class="sommaire-titre">3. Le Sacré-Cœur de Jésus</span>
+              </a>
+            </li>
+            <li>
+              <a href="#saint-michel" class="sommaire-carte">
+                <span class="sommaire-etiquette">Protection & Intercession</span>
+                <span class="sommaire-titre">4. Saint Michel Archange</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="liste-articles-longs">
+          <!-- 1. PRIÈRE DU CŒUR -->
+          <article class="article-blog article-long" id="priere-du-coeur">
+            <p class="meta-article">Tradition orientale & Oraison</p>
+            <h2>1. La prière du cœur : origine et pratique</h2>
+
+            <h3>Des Pères du désert à la Philocalie</h3>
+            <p>
+              Née dès les premiers siècles du christianisme chez les moines
+              d'Égypte, de Palestine et du mont Sinaï, la prière du cœur —
+              également appelée prière de Jésus — répond à l'exhortation de
+              saint Paul à prier sans cesse. Transmise à travers les recueils
+              spirituels de l'Orient chrétien, notamment la
+              <em>Philocalie</em>, et popularisée en Occident par les
+              <em>Récits d'un pèlerin russe</em> au XIXe siècle, elle consiste à
+              répéter intérieurement une courte invocation centrée sur le nom de
+              Jésus-Christ.
+            </p>
+
+            <div class="encadre-meditation">
+              <p class="encadre-meditation-titre">
+                Repères pour la méditation quotidienne
+              </p>
+              <ul>
+                <li>
+                  <strong>Une formule brève et rythmée :</strong> l'invocation
+                  traditionnelle s'adresse au Christ comme Fils de Dieu et
+                  Sauveur, en demandant sa miséricorde avec humilité.
+                </li>
+                <li>
+                  <strong>L'unité du corps et de l'esprit :</strong> dans la
+                  tradition hésychaste, cette répétition calme s'accorde avec le
+                  rythme naturel de la respiration pour apaiser les pensées
+                  dispersées.
+                </li>
+                <li>
+                  <strong>Le rôle de l'icône :</strong> placer une icône
+                  byzantine devant soi offre un point d'ancrage visuel qui aide
+                  à recueillir le regard durant ce temps de silence.
+                </li>
+              </ul>
+            </div>
+
+            <p>
+              <a href="affiches.html" class="lien-categorie">
+                Voir nos reproductions d'icônes pour votre coin prière →
+              </a>
+            </p>
+          </article>
+
+          <!-- 2. L'ANGÉLUS -->
+          <article class="article-blog article-long" id="angelus">
+            <p class="meta-article">Dévotion mariale & Rythme du jour</p>
+            <h2>2. L'Angélus : sanctifier matin, midi et soir</h2>
+
+            <h3>Origine médiévale des trois sonneries</h3>
+            <p>
+              La tradition de l'Angélus remonte au XIIIe siècle, lorsque les
+              ordres mendiants (notamment les franciscains) encouragèrent les
+              fidèles à saluer la Vierge Marie au son de la cloche du soir. Au
+              fil des siècles, l'usage s'étendit à l'aube puis au milieu de la
+              journée, faisant de ce tintement un repère familier dans les
+              campagnes et les villes d'Europe.
+            </p>
+
+            <div class="encadre-meditation">
+              <p class="encadre-meditation-titre">
+                Structure spirituelle de la prière
+              </p>
+              <ul>
+                <li>
+                  <strong>Premier temps — L'Annonciation :</strong> méditation
+                  sur l'annonce faite par l'ange Gabriel à Marie de la naissance
+                  du Sauveur, suivie d'un <em>Je vous salue Marie</em>.
+                </li>
+                <li>
+                  <strong>Deuxième temps — Le consentement de Marie :</strong>
+                  contemplation de l'accueil humble de la volonté de Dieu par la
+                  Vierge, suivie d'un deuxième <em>Je vous salue Marie</em>.
+                </li>
+                <li>
+                  <strong>Troisième temps — L'Incarnation :</strong> rappel du
+                  mystère du Verbe fait chair venant demeurer parmi les hommes,
+                  suivi d'un troisième <em>Je vous salue Marie</em> et d'une
+                  courte oraison finale.
+                </li>
+              </ul>
+            </div>
+
+            <p>
+              <a href="cadres.html" class="lien-categorie">
+                Découvrir nos cadres mariaux et religieux →
+              </a>
+            </p>
+          </article>
+
+          <!-- 3. SACRÉ-CŒUR -->
+          <article class="article-blog article-long" id="sacre-coeur">
+            <p class="meta-article">Patrimoine français & Paray-le-Monial</p>
+            <h2>3. La dévotion au Sacré-Cœur de Jésus</h2>
+
+            <h3>De saint Jean Eudes à sainte Marguerite-Marie Alacoque</h3>
+            <p>
+              Si la contemplation du côté transpercé du Christ remonte aux Pères
+              de l'Église et aux mystiques médiévaux, le culte liturgique du
+              Sacré-Cœur prend son essor en France au XVIIe siècle grâce à saint
+              Jean Eudes, puis aux apparitions reçues par sainte
+              Marguerite-Marie Alacoque à Paray-le-Monial entre 1673 et 1675.
+              Accompagnée par saint Claude La Colombière, elle diffusa le
+              message d'un amour divin ardent, souvent méconnu, appelant à la
+              confiance et à la réparation.
+            </p>
+
+            <div class="encadre-meditation">
+              <p class="encadre-meditation-titre">
+                Lire le symbolisme de l'image pieuse
+              </p>
+              <ul>
+                <li>
+                  <strong>La couronne d'épines et la blessure :</strong> elles
+                  rappellent le don total du Christ lors de sa Passion.
+                </li>
+                <li>
+                  <strong>La croix et les flammes :</strong> la croix surmonte le
+                  cœur entouré d'une lumière ardente, signe d'une charité
+                  inépuisable.
+                </li>
+                <li>
+                  <strong>L'intronisation dans les foyers :</strong> exposer
+                  cette image dans la maison demeure une tradition vivante pour
+                  confier sa famille à la paix du Christ.
+                </li>
+              </ul>
+            </div>
+
+            <p>
+              <a href="affiches.html" class="lien-categorie">
+                Voir nos affiches du Sacré-Cœur (formats A3 et A2) →
+              </a>
+            </p>
+          </article>
+
+          <!-- 4. SAINT MICHEL ARCHANGE -->
+          <article class="article-blog article-long" id="saint-michel">
+            <p class="meta-article">Écriture sainte & Protection</p>
+            <h2>4. Saint Michel Archange : le prince de la milice céleste</h2>
+
+            <h3>Signification biblique et histoire de la prière</h3>
+            <p>
+              Mentionné dans le livre de Daniel et dans l'Apocalypse, l'archange
+              Michel porte un nom hébreu signifiant « Qui est comme
+              Dieu ? » (<em>Quis ut Deus</em> en latin). Dès les
+              premiers siècles, la chrétienté l'honore comme le défenseur du
+              peuple de Dieu face aux forces du mal, notamment autour des
+              grands sanctuaires du mont Gargan en Italie et du
+              Mont-Saint-Michel en Normandie. À la fin du XIXe siècle, le pape
+              Léon XIII composa une célèbre prière d'intercession demandant son
+              secours dans le combat spirituel quotidien.
+            </p>
+
+            <div class="encadre-meditation">
+              <p class="encadre-meditation-titre">
+                Thèmes de la prière à Saint Michel
+              </p>
+              <ul>
+                <li>
+                  <strong>Demande de protection :</strong> invoquer le soutien de
+                  l'archange face aux épreuves, aux tentations et au
+                  découragement.
+                </li>
+                <li>
+                  <strong>Fidélité à Dieu :</strong> placer sa vie sous le
+                  regard du Seigneur en reconnaissant sa souveraineté face à
+                  l'orgueil.
+                </li>
+              </ul>
+            </div>
+
+            <p>
+              <a href="affiches.html" class="lien-categorie">
+                Découvrir notre affiche Saint Michel Archange →
+              </a>
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pied-page">
+      <div class="conteneur pied-contenu">
+        <div class="pied-marque">
+          <strong>Ma Boutique Chrétienne</strong>
+          <p>
+            Affiches religieuses, reproductions d'icônes byzantines et cadres
+            expédiés avec soin en France.
+          </p>
+        </div>
+
+        <div class="pied-droite">
+          <nav class="pied-liens" aria-label="Liens de pied de page">
+            <a href="index.html">Accueil</a>
+            <a href="affiches.html">Affiches</a>
+            <a href="cadres.html">Cadres</a>
+            <a href="divers.html">Divers</a>
+            <a href="blog.html">Blog</a>
+            <a href="histoire-prieres.html">Histoire & Prières</a>
+            <a href="panier.html">Panier</a>
+            <a href="contact.html">Contact</a>
+            <a href="mentions-legales-cgv.html">Mentions légales & CGV</a>
+          </nav>
+
+          <a
+            href="mailto:patrimoine.chretien.vivant@gmail.com"
+            class="lien-email-footer"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect width="20" height="16" x="2" y="4" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+            <span>Nous écrire</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <div id="annonce-panier" class="sr-only" aria-live="polite"></div>
+
+    <aside
+      class="tiroir-panier"
+      id="tiroir-panier"
+      aria-label="Votre sélection"
+      aria-hidden="true"
+    >
+      <div class="panier-entete">
+        <h2>Votre sélection</h2>
+        <button type="button" id="fermer-panier" aria-label="Fermer le panier">
+          ✕
+        </button>
+      </div>
+      <ul class="liste-panier" id="liste-panier"></ul>
+      <div class="panier-pied">
+        <div class="total-ligne">
+          <span>Total estimé (hors port)</span>
+          <strong id="total-panier">0,00 €</strong>
+        </div>
+        <a href="panier.html" class="btn-principal btn-plein">
+          Commander / Voir le panier
+        </a>
+      </div>
+    </aside>
+    <div class="voile" id="voile"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
