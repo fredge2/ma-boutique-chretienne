@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Ma Boutique Chrétienne — Achat d'affiches religieuses, icônes et cadres
+      chrétiens
+    </title>
+    <meta
+      name="description"
+      content="Commandez en ligne vos affiches chrétiennes restaurées, icônes byzantines et cadres religieux prêts à poser : Sacré-Cœur, Saint Michel, Sainte Famille. Cadeau baptême, communion et prière."
+    />
+    <meta
+      name="keywords"
+      content="affiche chrétienne, cadre religieux, icône byzantine, Sacré-Cœur de Jésus, Saint Michel Archange, cadeau baptême, art sacré, boutique catholique"
+    />
+    <link rel="canonical" href="https://ma-boutique-chretienne.eu/" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23faf7f2'/%3E%3Cpath d='M29 12h6v15h15v6H35v19h-6V33H14v-6h15V12z' fill='%23b68938'/%3E%3C/svg%3E"
+    />
+
+    <!-- Partage réseaux sociaux (Open Graph) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:site_name" content="Ma Boutique Chrétienne" />
+    <meta property="og:url" content="https://ma-boutique-chretienne.eu/" />
+    <meta
+      property="og:title"
+      content="Ma Boutique Chrétienne — Affiches religieuses, icônes et cadres d'art"
+    />
+    <meta
+      property="og:description"
+      content="Gravures anciennes restaurées et icônes lumineuses imprimées sur papier d'art ou encadrées."
+    />
+    <meta
+      property="og:image"
+      content="https://ma-boutique-chretienne.eu/assets/affiche_A3_sacre_coeur.jpg"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Données structurées SEO e-commerce -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Store",
+        "name": "Ma Boutique Chrétienne",
+        "url": "https://ma-boutique-chretienne.eu/",
+        "image": "https://ma-boutique-chretienne.eu/assets/affiche_A3_sacre_coeur.jpg",
+        "description": "Vente en ligne d'affiches religieuses restaurées, icônes chrétiennes et cadres prêts à poser.",
+        "currenciesAccepted": "EUR",
+        "priceRange": "€",
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Collection d'art sacré",
+          "itemListElement": [
+            { "@type": "OfferCatalog", "name": "Affiches chrétiennes" },
+            { "@type": "OfferCatalog", "name": "Cadres religieux" },
+            { "@type": "OfferCatalog", "name": "Articles divers de dévotion" }
+          ]
+        }
+      }
+    </script>
+    <link rel="canonical" href="https://ma-boutique-chretienne.eu/index.html" />
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+  </head>
+  <body>
+    <a href="#contenu-principal" class="lien-evitement">
+      Aller au contenu principal
+    </a>
+
+    <div class="barre-info">
+      Impression d'art sur papier épais • Emballage renforcé • Expédition
+      soignée
+    </div>
+
+    <header class="entete">
+      <div class="conteneur entete-contenu">
+        <a href="index.html" class="logo">
+          <span class="logo-symbole" aria-hidden="true">✝</span>
+          <span>Ma Boutique Chrétienne</span>
+        </a>
+
+        <nav
+          class="nav-principale"
+          id="nav-principale"
+          aria-label="Navigation principale"
+        >
+          <a href="index.html" aria-current="page">Accueil</a>
+          <a href="affiches.html">Affiches</a>
+          <a href="cadres.html">Cadres</a>
+          <a href="divers.html">Divers</a>
+          <a href="blog.html">Blog</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="actions-entete">
+          <button
+            type="button"
+            class="btn-panier"
+            id="ouvrir-panier"
+            aria-controls="tiroir-panier"
+            aria-expanded="false"
+            aria-label="Ouvrir votre sélection"
+          >
+            Panier (<span id="compteur-panier">0</span>)
+          </button>
+          <button
+            type="button"
+            class="btn-menu-mobile"
+            id="btn-menu-mobile"
+            aria-controls="nav-principale"
+            aria-expanded="false"
+          >
+            Menu
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="contenu-principal">
+      <!-- Bannière d'accueil -->
+      <section class="hero">
+        <div class="conteneur">
+          <p class="sur-titre">Art sacré & Tradition chrétienne</p>
+          <h1>
+            Des affiches et cadres religieux pour rayonner dans votre foyer
+          </h1>
+          <p class="hero-texte">
+            Reproductions fidèles de Gravures anciennes
+            imprimées en haute définition sur un papier mat de qualité ou proposées déjà
+            encadrées.
+          </p>
+          <div class="hero-actions">
+            <a href="affiches.html" class="btn-principal">
+              Voir les affiches
+            </a>
+            <a href="cadres.html" class="btn-secondaire">
+              Découvrir les cadres
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Accès par univers -->
+      <section class="conteneur section-espace" aria-labelledby="titre-univers">
+        <h2 id="titre-univers" class="titre-section">Nos collections</h2>
+        <p class="sous-titre-section">
+          Choisissez le format adapté à votre coin prière ou à offrir pour un
+          sacrement.
+        </p>
+
+        <div class="grille-categories">
+          <a href="affiches.html" class="carte-categorie">
+            <div>
+              <h3>Affiches & Icônes</h3>
+              <p>
+                Tirages haute définition au format A2 ou A3 sur papier mat épais
+                170 g/m².
+              </p>
+            </div>
+            <span class="lien-categorie">Explorer les affiches →</span>
+          </a>
+
+          <a href="cadres.html" class="carte-categorie">
+            <div>
+              <h3>Cadres prêts à poser</h3>
+              <p>
+                Illustrations et reproductions d'icones déjà montées sous verre dans un cadre
+                sobre.
+              </p>
+            </div>
+            <span class="lien-categorie">Explorer les cadres →</span>
+          </a>
+
+          <a href="divers.html" class="carte-categorie">
+            <div>
+              <h3>Divers & Papeterie pieuse</h3>
+              <p>
+                Cartes de prière, signets illustrés et petites créations
+                chrétiennes à prix doux.
+              </p>
+            </div>
+            <span class="lien-categorie">Découvrir la sélection →</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Sélection phare (blocs copiables) -->
+      <section class="conteneur section-espace" aria-labelledby="titre-phares">
+        <h2 id="titre-phares" class="titre-section">Créations à la une</h2>
+        <p class="sous-titre-section">
+          Nos reproductions les plus demandées par les familles et paroisses.
+        </p>
+
+        <div class="grille-produits">
+          <!-- === DÉBUT BLOC PRODUIT === -->
+          <article class="carte-produit">
+            <div class="visuel-produit">
+              <span class="badge badge-affiche">Affiche A3 et A2</span>
+              <img
+                src="assets/affiche_A3_sacre_coeur.jpg"
+                alt="Affiche vintage Sacré-Cœur de Jésus — Voilà ce Cœur qui a tant aimé les hommes"
+                width="600"
+                height="800"
+                loading="lazy"
+              />
+            </div>
+            <div class="corps-produit">
+              <p class="categorie-texte">Affiche d'art • 29,7 × 42 cm</p>
+              <h3>Le Sacré-Cœur de Jésus</h3>
+              <p class="description-courte">
+                Reproduction fidèle d'une image pieuse ancienne. Papier mat 170
+                g/m².
+              </p>
+              <div class="pied-produit">
+                <span class="prix">15,00 €</span>
+                <button
+                  type="button"
+                  class="btn-ajouter"
+                  data-nom="Affiche Sacré-Cœur (A3)"
+                  data-prix="15"
+                >
+                  Ajouter
+                </button>
+              </div>
+            </div>
+          </article>
+          <!-- === FIN BLOC PRODUIT === -->
+
+          <!-- === DÉBUT BLOC PRODUIT === -->
+          <article class="carte-produit">
+            <div class="visuel-produit">
+              <span class="badge badge-cadre">Cadre inclus</span>
+              <img
+                src="assets/cadre_christ_eucharistique.jpg"
+                alt="Cadre avec icône du Christ Eucharistique rompant le pain"
+                width="600"
+                height="800"
+                loading="lazy"
+              />
+            </div>
+            <div class="corps-produit">
+              <p class="categorie-texte">Cadre • Prêt à poser</p>
+              <h3>Cadre Christ Eucharistique</h3>
+              <p class="description-courte">
+                Icône du Christ rompant le pain présentée dans un cadre sobre.
+              </p>
+              <div class="pied-produit">
+                <span class="prix">12,00 €</span>
+                <button
+                  type="button"
+                  class="btn-ajouter"
+                  data-nom="Cadre Christ Eucharistique"
+                  data-prix="12"
+                >
+                  Ajouter
+                </button>
+              </div>
+            </div>
+          </article>
+          <!-- === FIN BLOC PRODUIT === -->
+
+          <!-- === DÉBUT BLOC PRODUIT === -->
+          <article class="carte-produit">
+            <div class="visuel-produit">
+              <span class="badge badge-icone">Affiche •  A3</span>
+              <img
+                src="assets/sainte_famille_gpt.png"
+                alt="Icône byzantine de la Sainte Famille sur fond doré lumineux"
+                width="600"
+                height="800"
+                loading="lazy"
+              />
+            </div>
+            <div class="corps-produit">
+              <p class="categorie-texte">Affiche d'art format A3 • Style byzantin</p>
+              <h3>Reproduction d' une Icône de la Sainte Famille</h3>
+              <p class="description-courte">
+                La Vierge Marie, Saint Joseph et l'Enfant Jésus sur fond doré
+                lumineux.
+              </p>
+              <div class="pied-produit">
+                <span class="prix">15,00 €</span>
+                <button
+                  type="button"
+                  class="btn-ajouter"
+                  data-nom="Affiche Icône Sainte Famille"
+                  data-prix="15"
+                >
+                  Ajouter
+                </button>
+              </div>
+            </div>
+          </article>
+          <!-- === FIN BLOC PRODUIT === -->
+        </div>
+      </section>
+
+      <!-- Bandeau réassurance -->
+      <section class="section-engagements" aria-label="Nos engagements qualité">
+        <div class="conteneur grille-engagements">
+          <div class="engagement">
+            <h2>Papier & Finition d'art</h2>
+            <p>
+              Impression haute précision sur papier épais au rendu mat naturel,
+              sans reflets gênants.
+            </p>
+          </div>
+          <div class="engagement">
+            <h2>Protection optimale</h2>
+            <p>
+              Affiches expédiées sous pochette rigide ou tube renforcé ; cadres
+              protégés par coins antichocs.
+            </p>
+          </div>
+          <div class="engagement">
+            <h2>Cadeau porteur de sens</h2>
+            <p>
+              Idéal pour un baptême, une première communion, une confirmation,
+              un mariage ou un coin prière.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pied-page">
+      <div class="conteneur pied-contenu">
+        <div class="pied-marque">
+          <strong>Ma Boutique Chrétienne</strong>
+          <p>
+            Affiches religieuses, reproductions d'icônes byzantines et cadres
+            expédiés avec soin en France.
+          </p>
+        </div>
+
+        <div class="pied-droite">
+          <nav class="pied-liens" aria-label="Liens de pied de page">
+            <a href="index.html">Accueil</a>
+            <a href="affiches.html">Affiches</a>
+            <a href="cadres.html">Cadres</a>
+            <a href="divers.html">Divers</a>
+            <a href="blog.html">Blog</a>
+            <a href="panier.html">Panier</a>
+            <a href="contact.html">Contact</a>
+          </nav>
+
+          <a
+            href="mailto:contact@maboutiquechretienne.fr"
+            class="lien-email-footer"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect width="20" height="16" x="2" y="4" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+            <span>Nous écrire</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <div id="annonce-panier" class="sr-only" aria-live="polite"></div>
+
+    <aside
+      class="tiroir-panier"
+      id="tiroir-panier"
+      aria-label="Votre sélection"
+      aria-hidden="true"
+    >
+      <div class="panier-entete">
+        <h2>Votre sélection</h2>
+        <button type="button" id="fermer-panier" aria-label="Fermer le panier">
+          ✕
+        </button>
+      </div>
+
+      <ul class="liste-panier" id="liste-panier"></ul>
+
+      <div class="panier-pied">
+        <div class="total-ligne">
+          <span>Total estimé (hors port)</span>
+          <strong id="total-panier">0,00 €</strong>
+        </div>
+        <a href="panier.html" class="btn-principal btn-plein">
+          Commander / Voir le panier
+        </a>
+      </div>
+    </aside>
+    <div class="voile" id="voile"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
